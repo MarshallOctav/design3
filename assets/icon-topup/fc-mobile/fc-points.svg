@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3dfbb0"/>
+      <stop offset=".45" stop-color="#12c97f"/>
+      <stop offset="1" stop-color="#067a4c"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a9a60"/>
+      <stop offset="1" stop-color="#045233"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#c9d3d8"/>
+      <stop offset="1" stop-color="#7d8a91"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1ee596"/>
+      <stop offset="1" stop-color="#05784a"/>
+    </linearGradient>
+    <!-- koin heksagon pipih (dilihat miring) -->
+    <g id="flat">
+      <path d="M0 6 18 0h20l18 6v6l-18 6H18L0 12z" fill="url(#side)"/>
+      <path d="M0 6 18 0h20l18 6-18 6H18z" fill="url(#g)"/>
+      <path d="M8 6 20 2h16l12 4-12 4H20z" fill="none" stroke="#d9fff0" stroke-opacity=".55" stroke-width="1.2"/>
+    </g>
+  </defs>
+  <!-- tumpukan koin di belakang -->
+  <use href="#flat" x="6" y="96"/>
+  <use href="#flat" x="6" y="88"/>
+  <use href="#flat" x="10" y="80"/>
+  <use href="#flat" x="66" y="98"/>
+  <use href="#flat" x="64" y="90"/>
+  <use href="#flat" x="68" y="82"/>
+  <use href="#flat" x="66" y="74"/>
+  <!-- koin depan tegak: heksagon hijau dengan bingkai perak & lambang FC -->
+  <g transform="rotate(-12 64 58)">
+    <path d="M64 12 104 35v46L64 104 24 81V35z" fill="#03432a"/>
+    <path d="M64 8 102 30v44L64 96 26 74V30z" fill="url(#s)"/>
+    <path d="M64 15 96 33.5v37L64 89 32 70.5v-37z" fill="url(#face)"/>
+    <path d="M64 15 96 33.5 64 52 32 33.5z" fill="#ffffff" fill-opacity=".12"/>
+    <!-- perisai perak -->
+    <path d="M64 30c7 3 13 4 19 4v13c0 13-8 21-19 26-11-5-19-13-19-26V34c6 0 12-1 19-4z" fill="url(#s)" stroke="#045233" stroke-width="2"/>
+    <text x="64" y="61" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="19" fill="#05603b" letter-spacing="-.5">FC</text>
+  </g>
+</svg>
